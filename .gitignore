@@ -1,0 +1,13 @@
+# Dataset images (too large for GitHub)
+train/
+valid/
+test/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.cache
+yolo26n.pt
+yolo11s.pt
